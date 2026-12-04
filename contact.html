@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact Us — Our Story Café &amp; Bakery</title>
+<!-- Material Symbols & Typography -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind Script -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config Verbatim -->
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "primary-fixed": "#ffddb1",
+            "on-primary": "#ffffff",
+            "on-secondary-fixed-variant": "#5b4132",
+            "outline": "#7f756a",
+            "tertiary-fixed-dim": "#f7b992",
+            "on-surface-variant": "#4e453c",
+            "on-error": "#ffffff",
+            "error": "#ba1a1a",
+            "on-tertiary-fixed-variant": "#673c1f",
+            "background": "#fef8f1",
+            "on-background": "#1d1b17",
+            "on-secondary-container": "#795c4c",
+            "on-tertiary": "#ffffff",
+            "outline-variant": "#d1c5b7",
+            "inverse-primary": "#e2c196",
+            "surface-variant": "#e7e2db",
+            "on-primary-container": "#473313",
+            "tertiary": "#825334",
+            "surface-container": "#f3ede6",
+            "primary": "#735a36",
+            "surface-bright": "#fef8f1",
+            "on-surface": "#1d1b17",
+            "primary-container": "#b99b72",
+            "secondary-fixed-dim": "#e4bfab",
+            "inverse-on-surface": "#f6f0e9",
+            "secondary-container": "#ffd8c3",
+            "on-primary-fixed-variant": "#594321",
+            "surface-container-lowest": "#ffffff",
+            "on-tertiary-container": "#532d10",
+            "surface-dim": "#dfd9d2",
+            "inverse-surface": "#32302c",
+            "secondary-fixed": "#ffdbc9",
+            "surface": "#fef8f1",
+            "tertiary-fixed": "#ffdbc7",
+            "on-error-container": "#93000a",
+            "primary-fixed-dim": "#e2c196",
+            "tertiary-container": "#cc936e",
+            "on-primary-fixed": "#291800",
+            "surface-tint": "#735a36",
+            "surface-container-low": "#f9f3ec",
+            "on-tertiary-fixed": "#311300",
+            "on-secondary-fixed": "#2b170a",
+            "error-container": "#ffdad6",
+            "on-secondary": "#ffffff",
+            "surface-container-high": "#ede7e0",
+            "secondary": "#755848",
+            "surface-container-highest": "#e7e2db"
+          },
+          "borderRadius": {
+            "DEFAULT": "1rem",
+            "lg": "2rem",
+            "xl": "3rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-sm": "0.5rem",
+            "margin": "1.5rem",
+            "margin-md": "3rem",
+            "margin-lg": "5rem",
+            "space-xs": "0.25rem",
+            "space-3xl": "6rem",
+            "gutter": "1.5rem",
+            "gutter-sm": "1rem",
+            "space-2xl": "4rem",
+            "space-xl": "2.5rem",
+            "gutter-lg": "2rem",
+            "space-md": "1rem",
+            "space-lg": "1.5rem"
+          },
+          "fontFamily": {
+            "headline-md": [
+              "Playfair Display"
+            ],
+            "display-hero": [
+              "Playfair Display"
+            ],
+            "headline-lg": [
+              "Playfair Display"
+            ],
+            "body-md": [
+              "Inter"
+            ],
+            "headline-lg-mobile": [
+              "Playfair Display"
+            ],
+            "body-lg": [
+              "Inter"
+            ],
+            "headline-sm": [
+              "Playfair Display"
+            ],
+            "body-sm": [
+              "Inter"
+            ],
+            "display-hero-mobile": [
+              "Playfair Display"
+            ],
+            "label-md": [
+              "Inter"
+            ],
+            "label-lg": [
+              "Inter"
+            ],
+            "label-sm": [
+              "Inter"
+            ]
+          },
+          "fontSize": {
+            "headline-md": [
+              "26px",
+              {
+                "lineHeight": "34px",
+                "fontWeight": "600"
+              }
+            ],
+            "display-hero": [
+              "56px",
+              {
+                "lineHeight": "68px",
+                "letterSpacing": "-0.02em",
+                "fontWeight": "600"
+              }
+            ],
+            "headline-lg": [
+              "38px",
+              {
+                "lineHeight": "46px",
+                "fontWeight": "600"
+              }
+            ],
+            "body-md": [
+              "15px",
+              {
+                "lineHeight": "24px",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-lg-mobile": [
+              "28px",
+              {
+                "lineHeight": "36px",
+                "fontWeight": "600"
+              }
+            ],
+            "body-lg": [
+              "17px",
+              {
+                "lineHeight": "28px",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-sm": [
+              "20px",
+              {
+                "lineHeight": "28px",
+                "fontWeight": "600"
+              }
+            ],
+            "body-sm": [
+              "13px",
+              {
+                "lineHeight": "20px",
+                "fontWeight": "400"
+              }
+            ],
+            "display-hero-mobile": [
+              "36px",
+              {
+                "lineHeight": "44px",
+                "letterSpacing": "-0.01em",
+                "fontWeight": "600"
+              }
+            ],
+            "label-md": [
+              "12px",
+              {
+                "lineHeight": "16px",
+                "letterSpacing": "0.05em",
+                "fontWeight": "500"
+              }
+            ],
+            "label-lg": [
+              "14px",
+              {
+                "lineHeight": "20px",
+                "letterSpacing": "0.02em",
+                "fontWeight": "600"
+              }
+            ],
+            "label-sm": [
+              "11px",
+              {
+                "lineHeight": "14px",
+                "letterSpacing": "0.08em",
+                "fontWeight": "600"
+              }
+            ]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    .custom-warm-shadow {
+      box-shadow: 0 16px 36px -8px rgba(69, 51, 44, 0.08), 0 4px 12px -2px rgba(69, 51, 44, 0.03);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface antialiased selection:bg-primary-container selection:text-surface-container-lowest">
+<!-- TopNavBar (Shared Component JSON Source of Truth) -->
+<header class="sticky top-0 z-50 w-full bg-surface/95 dark:bg-inverse-surface/95 backdrop-blur-md border-b border-outline-variant/30 dark:border-outline/20 shadow-[0_4px_20px_-4px_rgba(69,51,44,0.06)] dark:shadow-none transition-all">
+<div class="max-w-7xl mx-auto px-6 lg:px-12 h-20 flex items-center justify-between">
+<!-- Brand Logo -->
+<a class="font-headline-md text-headline-md tracking-tight text-primary dark:text-primary-fixed uppercase flex items-center gap-2" href="index.html">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">bakery_dining</span>
+<span>OUR STORY</span>
+</a>
+<!-- Desktop Nav Links (Active state determined semantically: Contact) -->
+<nav class="hidden md:flex items-center space-x-8">
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed pb-1 font-medium transition-colors text-label-lg font-label-lg" href="index.html">Home</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed pb-1 font-medium transition-colors text-label-lg font-label-lg" href="about.html">About Us</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed pb-1 font-medium transition-colors text-label-lg font-label-lg" href="our-story.html">Our Story</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed pb-1 font-medium transition-colors text-label-lg font-label-lg" href="menu.html">Menu</a>
+<!-- Active Target -->
+<a class="text-primary dark:text-primary-fixed border-b-2 border-primary-container dark:border-primary-fixed pb-1 font-semibold text-label-lg font-label-lg" href="contact.html">Contact</a>
+</nav>
+<!-- Trailing Action -->
+<div class="flex items-center gap-4">
+<a class="hidden sm:inline-flex items-center justify-center px-6 py-2.5 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg transition-all duration-200 ease-out hover:bg-secondary active:scale-95 shadow-sm" href="menu.html">
+          Order Now
+        </a>
+<button aria-label="Open Menu" class="md:hidden p-2 text-on-surface-variant hover:text-primary transition-colors focus:outline-none" type="button">
+<span class="material-symbols-outlined text-2xl">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main>
+<!-- Section 1: Contact Header & Narrative Intro -->
+<section class="relative pt-16 pb-12 lg:pt-24 lg:pb-16 bg-surface-container-low border-b border-outline-variant/30">
+<div class="max-w-7xl mx-auto px-6 lg:px-12 text-center">
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-surface-container border border-outline-variant/40 mb-6">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
+<span class="font-label-md text-label-md text-secondary">Artisanal Sanctuary &amp; Oven Haven</span>
+</div>
+<h1 class="font-headline-lg lg:font-display-hero text-headline-lg-mobile lg:text-display-hero text-on-surface mb-4">
+          Contact Us
+        </h1>
+<p class="font-headline-sm text-headline-sm text-primary mb-5 italic font-serif">
+          We'd Love to Hear Your Story.
+        </p>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+          Punya pertanyaan, ingin melakukan pemesanan, atau sekadar ingin menyapa? Tim Our Story siap membantu dan menyambutmu dengan hangat di Yogyakarta dan Bandung.
+        </p>
+</div>
+</section>
+<!-- Section 2 & 3: Main Two-Column Contact & Location Showcase (Directly inspired by wireframe) -->
+<section class="py-16 lg:py-24 bg-background">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+<!-- Left Column (Contact Information & Branches) -->
+<div class="lg:col-span-5 flex flex-col justify-between space-y-10">
+<div>
+<div class="border-b border-outline-variant/40 pb-6 mb-8">
+<h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-on-surface mb-2">
+                  Contact Us
+                </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                  Check out the stores in your area. Click below to view business hours and special services.
+                </p>
+</div>
+<!-- Quick Communication Touchpoints -->
+<div class="space-y-6 mb-10">
+<a class="group flex items-center gap-4 p-4 rounded-DEFAULT bg-surface-container-lowest border border-outline-variant/30 hover:border-primary-container transition-all custom-warm-shadow" href="mailto:oven.story@gmail.com">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-xl">mail</span>
+</div>
+<div>
+<span class="block font-label-sm text-label-sm uppercase tracking-wider text-outline">Primary Email</span>
+<span class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors text-base font-semibold">
+                      oven.story@gmail.com
+                    </span>
+<span class="block font-body-sm text-body-sm text-on-surface-variant">or hello@ourstory.id</span>
+</div>
+</a>
+<a class="group flex items-center gap-4 p-4 rounded-DEFAULT bg-surface-container-lowest border border-outline-variant/30 hover:border-primary-container transition-all custom-warm-shadow" href="https://wa.me/628236638763" rel="noopener noreferrer" target="_blank">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-xl">call</span>
+</div>
+<div>
+<span class="block font-label-sm text-label-sm uppercase tracking-wider text-outline">Direct Phone / WhatsApp</span>
+<span class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors text-base font-semibold">
+                      +62 8236-638-763
+                    </span>
+<span class="block font-body-sm text-body-sm text-on-surface-variant">Fast response for urgent requests</span>
+</div>
+</a>
+</div>
+<!-- Branch Locations -->
+<div class="space-y-6">
+<!-- Branch 1: Yogyakarta -->
+<div class="p-6 rounded-DEFAULT bg-surface-container-low border border-outline-variant/40">
+<div class="flex items-start justify-between gap-3 mb-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Yogyakarta Studio</h3>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">Primary Oven</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4 pl-7">
+                    Jalan Sabirin, no 40, Kotabaru, Gondokusuman, Kota Yogyakarta, D.I. Yogyakarta 55224
+                  </p>
+<div class="flex items-center gap-3 pl-7">
+<a class="inline-flex items-center gap-1.5 font-label-md text-label-md text-primary font-semibold hover:text-secondary underline underline-offset-4" href="https://maps.google.com" target="_blank">
+<span>View on Google Maps</span>
+<span class="material-symbols-outlined text-sm">open_in_new</span>
+</a>
+</div>
+</div>
+<!-- Branch 2: Bandung -->
+<div class="p-6 rounded-DEFAULT bg-surface-container-low border border-outline-variant/40">
+<div class="flex items-start justify-between gap-3 mb-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings: 'FILL' 1;">storefront</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Bandung Heritage</h3>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm">Boutique</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4 pl-7">
+                    Jalan Braga, no 56, Sumur Bandung, Kota Bandung, Jawa Barat 40111
+                  </p>
+<div class="flex items-center gap-3 pl-7">
+<a class="inline-flex items-center gap-1.5 font-label-md text-label-md text-primary font-semibold hover:text-secondary underline underline-offset-4" href="https://maps.google.com" target="_blank">
+<span>View on Google Maps</span>
+<span class="material-symbols-outlined text-sm">open_in_new</span>
+</a>
+</div>
+</div>
+<!-- Hours Breakdown -->
+<div class="p-5 rounded-DEFAULT bg-surface-container-lowest border border-outline-variant/30 flex items-start gap-4">
+<span class="material-symbols-outlined text-primary-container text-2xl mt-0.5">schedule</span>
+<div class="space-y-1">
+<h4 class="font-headline-sm text-headline-sm text-base text-on-surface">Bakehouse Hours</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+<strong class="font-medium text-on-surface">Mon – Fri:</strong> 08:00 – 21:00 WIB
+                    </p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+<strong class="font-medium text-on-surface">Sat – Sun:</strong> 07:30 – 22:00 WIB
+                    </p>
+</div>
+</div>
+<!-- Socials & Get Directions Button -->
+<div class="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4">
+<div class="flex items-center gap-3">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Socials:</span>
+<a class="w-9 h-9 rounded-full bg-surface-container hover:bg-primary-container hover:text-on-primary flex items-center justify-center transition-colors text-on-surface-variant" href="https://instagram.com" target="_blank" title="Instagram">
+<span class="font-label-sm font-semibold">IG</span>
+</a>
+<a class="w-9 h-9 rounded-full bg-surface-container hover:bg-primary-container hover:text-on-primary flex items-center justify-center transition-colors text-on-surface-variant" href="https://tiktok.com" target="_blank" title="TikTok">
+<span class="font-label-sm font-semibold">TT</span>
+</a>
+</div>
+<a class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-primary-container hover:bg-secondary text-on-primary font-label-lg text-label-lg transition-all duration-200 active:scale-95 shadow-sm" href="#map-canvas">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">near_me</span>
+<span>Get Directions</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column (Tactile Stylized Map inspired by Wireframe Reference) -->
+<div class="lg:col-span-7 sticky top-28" id="map-canvas">
+<div class="relative bg-surface-container-lowest rounded-lg p-3 sm:p-5 border border-outline-variant/40 custom-warm-shadow overflow-hidden">
+<!-- Map Top Bar / Controls -->
+<div class="flex items-center justify-between pb-4 px-2 border-b border-outline-variant/30 mb-3">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-secondary"></span>
+<span class="w-3 h-3 rounded-full bg-primary-container"></span>
+<span class="w-3 h-3 rounded-full bg-outline-variant"></span>
+<span class="ml-2 font-label-md text-label-md text-secondary font-medium hidden sm:inline">Store Locator: Java Region</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="p-1.5 rounded-full bg-surface-container hover:bg-surface-variant text-on-surface-variant transition-colors" title="Zoom In" type="button">
+<span class="material-symbols-outlined text-lg">add</span>
+</button>
+<button class="p-1.5 rounded-full bg-surface-container hover:bg-surface-variant text-on-surface-variant transition-colors" title="Zoom Out" type="button">
+<span class="material-symbols-outlined text-lg">remove</span>
+</button>
+<button class="p-1.5 rounded-full bg-surface-container hover:bg-surface-variant text-on-surface-variant transition-colors" title="Center View" type="button">
+<span class="material-symbols-outlined text-lg">my_location</span>
+</button>
+</div>
+</div>
+<!-- Stylized Custom Vector City Grid (Reflecting the exact layout of wireframe https://lh3.googleusercontent.com/aida-public/AB6AXuC6FXG7ZeEfM-pU5jI_Zfse2qjtNc9phA9oO5APiqOVg1_3w16KljIR0rmYPe_k4omybiUuCtOnskw-F5FalltjZ8lxFnjT6GPRoAi9CcjkfmllYt53qTi04VK1hZFXoTZj59WE91PEJnGS2qhCcfAE_CmTxlg2yiEpJ0FTkPIIMLuVdKiOgY84tyqp5QxwZ4XtfibWtz9Ebs7KSBxFOZTxCsl2vdkeybI2dZqhgmiSgGF1qbdrx2dz1YuPzhl_7lD73w) -->
+<div class="relative w-full aspect-[4/3] sm:aspect-[1/1] md:aspect-[4/3] lg:aspect-[1/1] rounded-DEFAULT overflow-hidden bg-[#FAF4ED] border border-outline-variant/30">
+<!-- City Blocks & Road Network SVG (matching wireframe tan landmass and cream streets) -->
+<svg class="absolute inset-0 w-full h-full object-cover" fill="none" viewbox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+<!-- Ground Tan Polygons / Districts -->
+<g fill="#D8C7B5" opacity="0.95">
+<!-- Top Left Blocks -->
+<path d="M 0 0 L 320 0 L 300 24 L 0 240 Z"></path>
+<path d="M 335 0 L 410 0 L 485 100 L 420 120 Z"></path>
+<path d="M 430 0 L 530 0 L 480 85 Z"></path>
+<path d="M 545 0 L 575 0 L 575 130 L 545 110 Z"></path>
+<path d="M 590 0 L 650 0 L 650 145 L 590 140 Z"></path>
+<path d="M 665 0 L 705 0 L 705 130 L 665 140 Z"></path>
+<path d="M 720 0 L 800 0 L 800 120 L 720 125 Z"></path>
+<!-- Braga & Kotabaru Central Meshes -->
+<path d="M 0 270 L 260 55 L 290 85 L 25 350 Z"></path>
+<path d="M 45 375 L 250 160 L 310 225 L 140 435 Z"></path>
+<path d="M 325 90 L 475 220 L 440 280 L 360 210 Z"></path>
+<path d="M 495 115 L 590 190 L 580 250 L 475 240 Z"></path>
+<path d="M 605 155 L 680 185 L 640 290 L 590 270 Z"></path>
+<path d="M 695 145 L 800 145 L 800 270 L 720 280 Z"></path>
+<!-- Mid Segment Blocks -->
+<path d="M 155 450 L 340 230 L 440 320 L 320 540 Z"></path>
+<path d="M 460 295 L 570 260 L 555 350 L 450 370 Z"></path>
+<path d="M 585 270 L 660 300 L 635 390 L 575 365 Z"></path>
+<path d="M 675 290 L 800 280 L 800 400 L 695 380 Z"></path>
+<!-- Bottom Right & Sweeping Corridors -->
+<path d="M 335 560 L 455 340 L 595 440 L 460 670 Z"></path>
+<path d="M 475 680 L 610 455 L 730 535 L 595 765 Z"></path>
+<path d="M 610 770 L 745 545 L 800 580 L 800 790 L 740 790 Z"></path>
+<!-- Lower Left Corner Patches -->
+<path d="M 0 380 L 30 360 L 15 540 L 0 540 Z"></path>
+<path d="M 0 570 L 35 570 L 40 780 L 0 780 Z"></path>
+<path d="M 50 560 L 130 460 L 260 550 L 175 720 Z"></path>
+<path d="M 195 725 L 285 555 L 430 675 L 340 800 L 220 800 Z"></path>
+<path d="M 50 740 L 160 740 L 160 800 L 50 800 Z"></path>
+</g>
+<!-- Broad Primary River / Major Highway Curve (Cream Negative Space) -->
+<path d="M -20 750 C 180 620, 260 380, 480 200 C 620 90, 720 40, 820 10" fill="none" stroke="#FFF9F2" stroke-linecap="round" stroke-width="44"></path>
+<path d="M 300 820 C 370 700, 490 560, 680 430 C 760 380, 800 350, 840 330" fill="none" stroke="#FFF9F2" stroke-linecap="round" stroke-width="36"></path>
+<path d="M 120 820 C 250 670, 360 580, 560 480 C 690 420, 770 380, 820 370" fill="none" stroke="#FFF9F2" stroke-linecap="round" stroke-width="26"></path>
+</svg>
+<!-- Soft Vignette Gradient -->
+<div class="absolute inset-0 bg-gradient-to-t from-background/40 via-transparent to-background/20 pointer-events-none"></div>
+<!-- Marker 1: Yogyakarta Studio (Kotabaru) - Positioned according to wireframe Pin 1 -->
+<div class="absolute top-[28%] left-[45%] -translate-x-1/2 -translate-y-full group cursor-pointer">
+<div class="relative flex flex-col items-center">
+<!-- Badge Tooltip -->
+<div class="opacity-0 group-hover:opacity-100 transition-opacity duration-200 absolute -top-14 whitespace-nowrap bg-on-surface text-surface-container-lowest px-3 py-1.5 rounded-full text-label-sm font-label-sm shadow-lg pointer-events-none flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span>Kotabaru Studio (Open)</span>
+</div>
+<!-- Custom SVG Pin Icon from Wireframe -->
+<div class="text-[#3E2D26] hover:scale-110 transition-transform duration-200 drop-shadow-md">
+<svg fill="none" height="52" viewbox="0 0 42 52" width="42" xmlns="http://www.w3.org/2000/svg">
+<path d="M21 0C9.402 0 0 9.402 0 21C0 35.5 19.2 50.8 20.08 51.5C20.35 51.7 20.67 51.8 21 51.8C21.33 51.8 21.65 51.7 21.92 51.5C22.8 50.8 42 35.5 42 21C42 9.402 32.598 0 21 0Z" fill="#45332C"></path>
+<circle cx="21" cy="21" fill="#FFF9F2" r="7"></circle>
+</svg>
+</div>
+<span class="mt-1 px-2.5 py-0.5 rounded-full bg-surface-container-lowest/90 border border-outline-variant/60 text-on-surface font-label-sm text-label-sm font-semibold shadow-sm backdrop-blur-xs">
+                      Yogyakarta
+                    </span>
+</div>
+</div>
+<!-- Marker 2: Bandung Heritage (Braga) - Positioned according to wireframe Pin 2 -->
+<div class="absolute top-[46%] right-[22%] translate-x-1/2 -translate-y-full group cursor-pointer">
+<div class="relative flex flex-col items-center">
+<!-- Tooltip -->
+<div class="opacity-0 group-hover:opacity-100 transition-opacity duration-200 absolute -top-14 whitespace-nowrap bg-on-surface text-surface-container-lowest px-3 py-1.5 rounded-full text-label-sm font-label-sm shadow-lg pointer-events-none flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-secondary-fixed"></span>
+<span>Braga Boutique (Open)</span>
+</div>
+<!-- Pin Icon -->
+<div class="text-[#3E2D26] hover:scale-110 transition-transform duration-200 drop-shadow-md">
+<svg fill="none" height="52" viewbox="0 0 42 52" width="42" xmlns="http://www.w3.org/2000/svg">
+<path d="M21 0C9.402 0 0 9.402 0 21C0 35.5 19.2 50.8 20.08 51.5C20.35 51.7 20.67 51.8 21 51.8C21.33 51.8 21.65 51.7 21.92 51.5C22.8 50.8 42 35.5 42 21C42 9.402 32.598 0 21 0Z" fill="#45332C"></path>
+<circle cx="21" cy="21" fill="#FFF9F2" r="7"></circle>
+</svg>
+</div>
+<span class="mt-1 px-2.5 py-0.5 rounded-full bg-surface-container-lowest/90 border border-outline-variant/60 text-on-surface font-label-sm text-label-sm font-semibold shadow-sm backdrop-blur-xs">
+                      Bandung
+                    </span>
+</div>
+</div>
+<!-- Marker 3: Upcoming Pop-up Sanctuary - Positioned according to wireframe Pin 3 -->
+<div class="absolute bottom-[24%] left-[68%] -translate-x-1/2 group cursor-pointer">
+<div class="relative flex flex-col items-center">
+<div class="text-[#755848] hover:scale-110 transition-transform duration-200 drop-shadow-md">
+<svg fill="none" height="42" viewbox="0 0 42 52" width="34" xmlns="http://www.w3.org/2000/svg">
+<path d="M21 0C9.402 0 0 9.402 0 21C0 35.5 19.2 50.8 20.08 51.5C20.35 51.7 20.67 51.8 21 51.8C21.33 51.8 21.65 51.7 21.92 51.5C22.8 50.8 42 35.5 42 21C42 9.402 32.598 0 21 0Z" fill="#755848"></path>
+<circle cx="21" cy="21" fill="#FFF9F2" r="6"></circle>
+</svg>
+</div>
+<span class="mt-1 px-2 py-0.5 rounded-full bg-surface-container-lowest/80 border border-outline-variant/50 text-secondary font-label-sm text-[10px] font-semibold">
+                      Workshop Space
+                    </span>
+</div>
+</div>
+<!-- Bottom Floating City Switcher Badge -->
+<div class="absolute bottom-4 left-4 right-4 sm:left-auto sm:right-4 bg-surface-container-lowest/95 backdrop-blur-md px-4 py-2.5 rounded-full border border-outline-variant/40 shadow-md flex items-center justify-between sm:justify-start gap-4">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-primary-container"></span>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">2 Active Boutiques</span>
+</div>
+<span class="text-outline-variant">|</span>
+<a class="font-label-sm text-label-sm text-primary font-semibold hover:underline flex items-center gap-1" href="https://maps.google.com" target="_blank">
+<span>Direct GPS</span>
+<span class="material-symbols-outlined text-xs">navigation</span>
+</a>
+</div>
+</div>
+<!-- Map Footnote -->
+<p class="font-body-sm text-body-sm text-outline mt-3 px-2 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm">info</span>
+<span>Semua cabang Our Story menyediakan fasilitas parkir mobil &amp; valet khusus akhir pekan.</span>
+</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Contact Form ("Send Us a Message") -->
+<section class="py-16 lg:py-24 bg-surface-container-low border-y border-outline-variant/30">
+<div class="max-w-4xl mx-auto px-6 lg:px-8">
+<div class="text-center mb-12">
+<span class="font-label-md text-label-md text-primary font-semibold uppercase tracking-wider block mb-2">Direct Correspondence</span>
+<h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-on-surface mb-3">
+            Send Us a Message
+          </h2>
+<p class="font-headline-sm text-headline-sm text-secondary italic font-serif">
+            Your Story Matters to Us.
+          </p>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl mx-auto mt-2">
+            Isi formulir di bawah ini dan artisan concierge kami akan membalas pesan Anda dalam kurun waktu kurang dari 24 jam.
+          </p>
+</div>
+<form class="bg-surface-container-lowest p-8 sm:p-12 rounded-lg border border-outline-variant/40 custom-warm-shadow space-y-6" id="contact-form">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<!-- Full Name -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-2" for="name">
+                Full Name <span class="text-error">*</span>
+</label>
+<input class="w-full px-5 py-3 rounded-full bg-surface-container-low border border-outline-variant/40 text-on-surface placeholder:text-outline text-body-md font-body-md focus:border-primary-container focus:ring-1 focus:ring-primary-container focus:bg-surface-container-lowest transition-all outline-none" id="name" name="name" placeholder="misal: Raditya Pratama" required="" type="text"/>
+</div>
+<!-- Email Address -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-2" for="email">
+                Email Address <span class="text-error">*</span>
+</label>
+<input class="w-full px-5 py-3 rounded-full bg-surface-container-low border border-outline-variant/40 text-on-surface placeholder:text-outline text-body-md font-body-md focus:border-primary-container focus:ring-1 focus:ring-primary-container focus:bg-surface-container-lowest transition-all outline-none" id="email" name="email" placeholder="nama@email.com" required="" type="email"/>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<!-- Phone Number -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-2" for="phone">
+                Phone Number <span class="font-normal text-outline text-xs">(Opsional / WhatsApp)</span>
+</label>
+<input class="w-full px-5 py-3 rounded-full bg-surface-container-low border border-outline-variant/40 text-on-surface placeholder:text-outline text-body-md font-body-md focus:border-primary-container focus:ring-1 focus:ring-primary-container focus:bg-surface-container-lowest transition-all outline-none" id="phone" name="phone" placeholder="+62 8..." type="tel"/>
+</div>
+<!-- Subject Dropdown -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-2" for="subject">
+                Subject <span class="text-error">*</span>
+</label>
+<div class="relative">
+<select class="w-full px-5 py-3 rounded-full bg-surface-container-low border border-outline-variant/40 text-on-surface text-body-md font-body-md focus:border-primary-container focus:ring-1 focus:ring-primary-container focus:bg-surface-container-lowest transition-all outline-none appearance-none cursor-pointer" id="subject" name="subject" required="">
+<option disabled="" selected="" value="">Pilih Keperluan Anda</option>
+<option value="General Inquiry">General Inquiry &amp; Greeting</option>
+<option value="Custom Cake Order">Custom Cake Order (H-3)</option>
+<option value="Table Reservation">Table Reservation</option>
+<option value="Event Collaboration">Event &amp; Workshop Collaboration</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-outline">
+                  expand_more
+                </span>
+</div>
+</div>
+</div>
+<!-- Message -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-2" for="message">
+              Message <span class="text-error">*</span>
+</label>
+<textarea class="w-full px-5 py-4 rounded-DEFAULT bg-surface-container-low border border-outline-variant/40 text-on-surface placeholder:text-outline text-body-md font-body-md focus:border-primary-container focus:ring-1 focus:ring-primary-container focus:bg-surface-container-lowest transition-all outline-none resize-y" id="message" name="message" placeholder="Ceritakan rencana acara, pesanan khusus kue tart, atau pertanyaan seputar menu kami..." required="" rows="4"></textarea>
+</div>
+<!-- Submit Button & Confirmation Notice -->
+<div class="pt-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+<p class="font-body-sm text-body-sm text-outline text-center sm:text-left">
+              Data Anda dirahasiakan dan hanya digunakan untuk keperluan pelayanan café.
+            </p>
+<button class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-primary-container hover:bg-secondary text-on-primary font-label-lg text-label-lg transition-all duration-200 active:scale-95 shadow-md flex items-center justify-center gap-2 group" type="submit">
+<span>Send Message</span>
+<span class="material-symbols-outlined text-lg group-hover:translate-x-1 transition-transform">send</span>
+</button>
+</div>
+</form>
+</div>
+</section>
+<!-- Section 5: FAQ Accordion ("Frequently Asked Questions") -->
+<section class="py-16 lg:py-24 bg-background">
+<div class="max-w-4xl mx-auto px-6 lg:px-8">
+<div class="text-center mb-14">
+<div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-surface-container mb-3 text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-base">quiz</span>
+<span>Tanya Jawab</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-on-surface mb-3">
+            Frequently Asked Questions
+          </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+            Hal-hal yang sering ditanyakan sahabat Our Story sebelum berkunjung atau memesan.
+          </p>
+</div>
+<!-- Accordions Container -->
+<div class="space-y-4" id="faq-accordion-group">
+<!-- Item 1 -->
+<div class="faq-item border border-outline-variant/40 rounded-DEFAULT bg-surface-container-lowest overflow-hidden transition-all duration-200">
+<button aria-expanded="false" class="faq-button w-full px-6 py-5 text-left flex items-center justify-between gap-4 focus:outline-none" type="button">
+<span class="font-headline-sm text-headline-sm text-base lg:text-headline-sm text-on-surface">
+                1. Apakah Our Story menerima pesanan custom cake?
+              </span>
+<span class="faq-icon material-symbols-outlined text-primary-container transition-transform duration-200">
+                keyboard_arrow_down
+              </span>
+</button>
+<div class="faq-content hidden px-6 pb-6 pt-1 text-on-surface-variant font-body-md text-body-md border-t border-outline-variant/20 bg-surface-container-low/40">
+              Ya, kami melayani pesanan kue ulang tahun, pernikahan, dan custom cake dengan reservasi minimal H-3. Anda dapat memilih tema dekorasi, sponge base, hingga artisanal cream sesuai selera.
+            </div>
+</div>
+<!-- Item 2 -->
+<div class="faq-item border border-outline-variant/40 rounded-DEFAULT bg-surface-container-lowest overflow-hidden transition-all duration-200">
+<button aria-expanded="false" class="faq-button w-full px-6 py-5 text-left flex items-center justify-between gap-4 focus:outline-none" type="button">
+<span class="font-headline-sm text-headline-sm text-base lg:text-headline-sm text-on-surface">
+                2. Apakah tersedia layanan takeaway dan delivery online?
+              </span>
+<span class="faq-icon material-symbols-outlined text-primary-container transition-transform duration-200">
+                keyboard_arrow_down
+              </span>
+</button>
+<div class="faq-content hidden px-6 pb-6 pt-1 text-on-surface-variant font-body-md text-body-md border-t border-outline-variant/20 bg-surface-container-low/40">
+              Tentu! Anda dapat memesan langsung untuk takeaway atau melalui layanan kurir online dan WhatsApp resmi kami. Untuk pastry hangat dan sourdough, kami menyarankan pengiriman instan.
+            </div>
+</div>
+<!-- Item 3 -->
+<div class="faq-item border border-outline-variant/40 rounded-DEFAULT bg-surface-container-lowest overflow-hidden transition-all duration-200">
+<button aria-expanded="false" class="faq-button w-full px-6 py-5 text-left flex items-center justify-between gap-4 focus:outline-none" type="button">
+<span class="font-headline-sm text-headline-sm text-base lg:text-headline-sm text-on-surface">
+                3. Bagaimana cara melakukan pemesanan untuk hampers atau acara besar?
+              </span>
+<span class="faq-icon material-symbols-outlined text-primary-container transition-transform duration-200">
+                keyboard_arrow_down
+              </span>
+</button>
+<div class="faq-content hidden px-6 pb-6 pt-1 text-on-surface-variant font-body-md text-body-md border-t border-outline-variant/20 bg-surface-container-low/40">
+              Hubungi tim kami melalui WhatsApp di <a class="text-primary font-semibold underline" href="https://wa.me/628236638763">+62 823-6638-763</a> untuk katalog hampers musiman, dessert table catering, dan penawaran kuantitas khusus.
+            </div>
+</div>
+<!-- Item 4 -->
+<div class="faq-item border border-outline-variant/40 rounded-DEFAULT bg-surface-container-lowest overflow-hidden transition-all duration-200">
+<button aria-expanded="false" class="faq-button w-full px-6 py-5 text-left flex items-center justify-between gap-4 focus:outline-none" type="button">
+<span class="font-headline-sm text-headline-sm text-base lg:text-headline-sm text-on-surface">
+                4. Apakah tersedia tempat untuk belajar atau bekerja (work from café)?
+              </span>
+<span class="faq-icon material-symbols-outlined text-primary-container transition-transform duration-200">
+                keyboard_arrow_down
+              </span>
+</button>
+<div class="faq-content hidden px-6 pb-6 pt-1 text-on-surface-variant font-body-md text-body-md border-t border-outline-variant/20 bg-surface-container-low/40">
+              Ya, seluruh area kami dilengkapi stopkontak yang memadai di dekat meja, Wi-Fi berkecepatan tinggi, serta suasana yang tenang dan nyaman untuk produktivitas Anda.
+            </div>
+</div>
+<!-- Item 5 -->
+<div class="faq-item border border-outline-variant/40 rounded-DEFAULT bg-surface-container-lowest overflow-hidden transition-all duration-200">
+<button aria-expanded="false" class="faq-button w-full px-6 py-5 text-left flex items-center justify-between gap-4 focus:outline-none" type="button">
+<span class="font-headline-sm text-headline-sm text-base lg:text-headline-sm text-on-surface">
+                5. Apakah café menerima reservasi untuk acara kecil atau workshop?
+              </span>
+<span class="faq-icon material-symbols-outlined text-primary-container transition-transform duration-200">
+                keyboard_arrow_down
+              </span>
+</button>
+<div class="faq-content hidden px-6 pb-6 pt-1 text-on-surface-variant font-body-md text-body-md border-t border-outline-variant/20 bg-surface-container-low/40">
+              Kami menyediakan private room dan semi-outdoor space untuk pertemuan intim, arisan, maupun workshop kreatif. Harap hubungi tim operasional kami 1 minggu sebelum jadwal acara.
+            </div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer (Shared Component JSON Source of Truth) -->
+<footer class="w-full bg-secondary dark:bg-on-background text-on-secondary dark:text-inverse-on-surface border-t border-secondary-fixed-dim/20 dark:border-outline/20">
+<div class="max-w-7xl mx-auto px-6 lg:px-12 py-16 lg:py-20">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12 pb-14 border-b border-secondary-fixed-dim/15">
+<!-- Col 1: Brand & Craft Promise -->
+<div class="space-y-4">
+<span class="font-headline-md text-headline-md tracking-normal text-secondary-fixed dark:text-secondary-fixed-dim block">
+            OUR STORY
+          </span>
+<p class="font-body-sm text-body-sm text-on-secondary/80 leading-relaxed">
+            Freshly Baked Moments, Made for Your Pause. Ruang jeda artisanal di Yogyakarta &amp; Bandung yang menyajikan roti sourdough segar, kopi beraroma tenang, dan kehangatan cerita.
+          </p>
+<div class="pt-2 text-secondary-fixed flex items-center gap-3">
+<span class="material-symbols-outlined text-xl">coffee</span>
+<span class="font-label-sm text-label-sm tracking-wider uppercase">Artisanal Sanctuary</span>
+</div>
+</div>
+<!-- Col 2: Navigation Links -->
+<div>
+<h4 class="font-headline-sm text-headline-sm text-base text-secondary-fixed mb-5 font-semibold">
+            Explore
+          </h4>
+<ul class="space-y-2.5 font-label-md text-label-md">
+<li><a class="text-on-secondary/80 dark:text-surface-variant hover:text-secondary-fixed transition-colors" href="index.html">Home</a></li>
+<li><a class="text-on-secondary/80 dark:text-surface-variant hover:text-secondary-fixed transition-colors" href="about.html">About Us</a></li>
+<li><a class="text-on-secondary/80 dark:text-surface-variant hover:text-secondary-fixed transition-colors" href="our-story.html">Our Story</a></li>
+<li><a class="text-on-secondary/80 dark:text-surface-variant hover:text-secondary-fixed transition-colors" href="menu.html">Menu</a></li>
+<li><a class="text-secondary-fixed dark:text-secondary-fixed font-semibold underline underline-offset-4" href="contact.html">Contact</a></li>
+</ul>
+</div>
+<!-- Col 3: Legal & Trust -->
+<div>
+<h4 class="font-headline-sm text-headline-sm text-base text-secondary-fixed mb-5 font-semibold">
+            Polices &amp; Care
+          </h4>
+<ul class="space-y-2.5 font-label-md text-label-md">
+<li><a class="text-on-secondary/80 dark:text-surface-variant hover:text-secondary-fixed transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="text-on-secondary/80 dark:text-surface-variant hover:text-secondary-fixed transition-colors" href="#">Terms of Service</a></li>
+<li><a class="text-on-secondary/80 dark:text-surface-variant hover:text-secondary-fixed transition-colors" href="#">Dietary &amp; Allergen Guide</a></li>
+<li><a class="text-on-secondary/80 dark:text-surface-variant hover:text-secondary-fixed transition-colors" href="contact.html">Catering Inquiries</a></li>
+</ul>
+</div>
+<!-- Col 4: Visit & Direct Contact -->
+<div class="space-y-4">
+<h4 class="font-headline-sm text-headline-sm text-base text-secondary-fixed mb-4 font-semibold">
+            Direct Reach
+          </h4>
+<p class="font-body-sm text-body-sm text-on-secondary/80">
+            Kotabaru, Yogyakarta <br/>
+            Braga, Bandung
+          </p>
+<p class="font-body-sm text-body-sm text-secondary-fixed font-medium">
+            oven.story@gmail.com <br/>
+            +62 8236-638-763
+          </p>
+<div class="pt-2 flex items-center gap-3">
+<span class="w-2.5 h-2.5 rounded-full bg-primary-container"></span>
+<span class="font-label-sm text-label-sm text-on-secondary/70">Ovens Active Daily</span>
+</div>
+</div>
+</div>
+<!-- Copyright row -->
+<div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 font-body-sm text-body-sm text-on-secondary/70">
+<p>Copyright 2026 Our Story Café &amp; Bakery. All Rights Reserved.</p>
+<p class="text-xs text-on-secondary/50">Designed with warm editorial poise for mindful pauses.</p>
+</div>
+</div>
+</footer>
+<!-- Light Micro-interactions Script -->
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // FAQ Accordion Toggle Interaction
+      const accordionButtons = document.querySelectorAll('.faq-button');
+      accordionButtons.forEach(button => {
+        button.addEventListener('click', () => {
+          const content = button.nextElementSibling;
+          const icon = button.querySelector('.faq-icon');
+          const isExpanded = button.getAttribute('aria-expanded') === 'true';
+
+          // Close other accordions
+          accordionButtons.forEach(otherButton => {
+            if (otherButton !== button) {
+              otherButton.setAttribute('aria-expanded', 'false');
+              otherButton.nextElementSibling.classList.add('hidden');
+              const otherIcon = otherButton.querySelector('.faq-icon');
+              if (otherIcon) otherIcon.style.transform = 'rotate(0deg)';
+            }
+          });
+
+          // Toggle current
+          if (isExpanded) {
+            button.setAttribute('aria-expanded', 'false');
+            content.classList.add('hidden');
+            icon.style.transform = 'rotate(0deg)';
+          } else {
+            button.setAttribute('aria-expanded', 'true');
+            content.classList.remove('hidden');
+            icon.style.transform = 'rotate(180deg)';
+          }
+        });
+      });
+
+      // Contact Form Simulated Submission
+      const contactForm = document.getElementById('contact-form');
+      if (contactForm) {
+        contactForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const submitBtn = contactForm.querySelector('button[type="submit"]');
+          const originalText = submitBtn.innerHTML;
+          
+          submitBtn.innerHTML = `
+            <span class="material-symbols-outlined text-lg animate-spin">progress_activity</span>
+            <span>Sending Story...</span>
+          `;
+          submitBtn.disabled = true;
+
+          setTimeout(() => {
+            submitBtn.innerHTML = `
+              <span class="material-symbols-outlined text-lg">check_circle</span>
+              <span>Pesan Terkirim!</span>
+            `;
+            submitBtn.classList.remove('bg-primary-container', 'hover:bg-secondary');
+            submitBtn.classList.add('bg-[#705444]');
+            
+            contactForm.reset();
+            
+            setTimeout(() => {
+              submitBtn.innerHTML = originalText;
+              submitBtn.disabled = false;
+              submitBtn.classList.add('bg-primary-container', 'hover:bg-secondary');
+              submitBtn.classList.remove('bg-[#705444]');
+            }, 3500);
+          }, 1200);
+        });
+      }
+    });
+  </script>
+</body></html>

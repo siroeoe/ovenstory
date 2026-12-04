@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Our Story Café &amp; Bakery | Freshly Baked Moments</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "primary-fixed": "#ffddb1",
+            "on-primary": "#ffffff",
+            "on-secondary-fixed-variant": "#5b4132",
+            "outline": "#7f756a",
+            "tertiary-fixed-dim": "#f7b992",
+            "on-surface-variant": "#4e453c",
+            "on-error": "#ffffff",
+            "error": "#ba1a1a",
+            "on-tertiary-fixed-variant": "#673c1f",
+            "background": "#fef8f1",
+            "on-background": "#1d1b17",
+            "on-secondary-container": "#795c4c",
+            "on-tertiary": "#ffffff",
+            "outline-variant": "#d1c5b7",
+            "inverse-primary": "#e2c196",
+            "surface-variant": "#e7e2db",
+            "on-primary-container": "#473313",
+            "tertiary": "#825334",
+            "surface-container": "#f3ede6",
+            "primary": "#735a36",
+            "surface-bright": "#fef8f1",
+            "on-surface": "#1d1b17",
+            "primary-container": "#b99b72",
+            "secondary-fixed-dim": "#e4bfab",
+            "inverse-on-surface": "#f6f0e9",
+            "secondary-container": "#ffd8c3",
+            "on-primary-fixed-variant": "#594321",
+            "surface-container-lowest": "#ffffff",
+            "on-tertiary-container": "#532d10",
+            "surface-dim": "#dfd9d2",
+            "inverse-surface": "#32302c",
+            "secondary-fixed": "#ffdbc9",
+            "surface": "#fef8f1",
+            "tertiary-fixed": "#ffdbc7",
+            "on-error-container": "#93000a",
+            "primary-fixed-dim": "#e2c196",
+            "tertiary-container": "#cc936e",
+            "on-primary-fixed": "#291800",
+            "surface-tint": "#735a36",
+            "surface-container-low": "#f9f3ec",
+            "on-tertiary-fixed": "#311300",
+            "on-secondary-fixed": "#2b170a",
+            "error-container": "#ffdad6",
+            "on-secondary": "#ffffff",
+            "surface-container-high": "#ede7e0",
+            "secondary": "#755848",
+            "surface-container-highest": "#e7e2db"
+          },
+          "borderRadius": {
+            "DEFAULT": "1rem",
+            "lg": "2rem",
+            "xl": "3rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-sm": "0.5rem",
+            "margin": "1.5rem",
+            "margin-md": "3rem",
+            "margin-lg": "5rem",
+            "space-xs": "0.25rem",
+            "space-3xl": "6rem",
+            "gutter": "1.5rem",
+            "gutter-sm": "1rem",
+            "space-2xl": "4rem",
+            "space-xl": "2.5rem",
+            "gutter-lg": "2rem",
+            "space-md": "1rem",
+            "space-lg": "1.5rem"
+          },
+          "fontFamily": {
+            "headline-md": ["Playfair Display"],
+            "display-hero": ["Playfair Display"],
+            "headline-lg": ["Playfair Display"],
+            "body-md": ["Inter"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "body-lg": ["Inter"],
+            "headline-sm": ["Playfair Display"],
+            "body-sm": ["Inter"],
+            "display-hero-mobile": ["Playfair Display"],
+            "label-md": ["Inter"],
+            "label-lg": ["Inter"],
+            "label-sm": ["Inter"]
+          },
+          "fontSize": {
+            "headline-md": ["26px", { "lineHeight": "34px", "fontWeight": "600" }],
+            "display-hero": ["56px", { "lineHeight": "68px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "headline-lg": ["38px", { "lineHeight": "46px", "fontWeight": "600" }],
+            "body-md": ["15px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "600" }],
+            "body-lg": ["17px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "body-sm": ["13px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "display-hero-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    .warm-card-shadow {
+      box-shadow: 0 16px 36px -8px rgba(69, 51, 44, 0.08), 0 4px 12px -2px rgba(69, 51, 44, 0.03);
+    }
+    .ghost-hairline {
+      border: 1px solid rgba(185, 155, 114, 0.25);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TOP APP BAR -->
+<header class="sticky top-0 z-50 w-full bg-surface/95 dark:bg-inverse-surface/95 backdrop-blur-md border-b border-outline-variant/30 dark:border-outline/20 shadow-[0_4px_20px_-4px_rgba(69,51,44,0.06)] dark:shadow-none">
+<div class="max-w-7xl mx-auto px-6 lg:px-12 h-20 flex items-center justify-between">
+<!-- Brand Logo / Product Name -->
+<a class="font-headline-md text-headline-md tracking-tight text-primary dark:text-primary-fixed uppercase flex items-center gap-2 group" href="index.html">
+<span class="font-headline-md text-headline-md font-bold">OUR STORY</span>
+</a>
+<!-- Desktop Navigation Links -->
+<nav class="hidden md:flex items-center gap-8">
+<!-- Active link: Home -->
+<a class="text-primary dark:text-primary-fixed border-b-2 border-primary-container dark:border-primary-fixed pb-1 font-semibold text-label-lg font-label-lg transition-colors" href="index.html">
+          Home
+        </a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed pb-1 font-medium transition-colors text-label-lg font-label-lg" href="about.html">
+          About Us
+        </a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed pb-1 font-medium transition-colors text-label-lg font-label-lg" href="our-story.html">
+          Our Story
+        </a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed pb-1 font-medium transition-colors text-label-lg font-label-lg" href="menu.html">
+          Menu
+        </a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed pb-1 font-medium transition-colors text-label-lg font-label-lg" href="contact.html">
+          Contact
+        </a>
+</nav>
+<!-- Trailing Action -->
+<div class="flex items-center gap-4">
+<a class="hidden sm:inline-flex items-center justify-center px-6 py-2.5 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-all duration-200 ease-out active:scale-95 shadow-sm" href="menu.html">
+          Order Now
+        </a>
+<!-- Mobile Hamburger Menu Button -->
+<button aria-label="Open Navigation Menu" class="md:hidden text-primary p-2 focus:outline-none transition-transform active:scale-90" type="button">
+<span class="material-symbols-outlined text-[28px]" data-icon="menu">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main>
+<!-- SECTION 1: HERO BANNER -->
+<section class="relative w-full overflow-hidden bg-surface-container-low py-12 md:py-20 lg:py-24" id="home">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="relative w-full rounded-2xl md:rounded-3xl overflow-hidden min-h-[560px] md:min-h-[640px] flex items-center justify-center text-center p-6 md:p-12 warm-card-shadow">
+<!-- Bakery Showcase Imagery Background -->
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover object-center filter brightness-[0.68] contrast-[1.05]" data-alt="A warm, golden lit artisan bakery showcase filled with delectable multi-tiered strawberry sponge cakes, berry tarts, glazed croissants, and fine pastries under soft vintage amber incandescent glow, captured in an elegant editorial food photography aesthetic with creamy warm ivory and rich caramel tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAv8SghcnAI-7PMzio3Q9w-F1ZpSgRe4oCBegYG5cCgXLghBr9WbzpRx74Zh6LOCpzWmEHrvgoTosBacJJ1Nw6vV4XKGwZHuH9Btv0WlxSSa6xTRM6Qad7JP9D7AptKuuYLipk4PHbZtV_AWUJ5eszwE-lndQpALLAqM3r75KUfX7p5YrK7Rjrg_FSLuY-xKbT4hOo2VQZmrmzmpaQn5TMEwDf3CuxU4MxxQ4DAejBzwpEVicDbhuv"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-black/30"></div>
+</div>
+<!-- Hero Content Overlay -->
+<div class="relative z-10 max-w-3xl mx-auto text-on-primary flex flex-col items-center">
+<span class="inline-block px-4 py-1.5 rounded-full bg-surface-container-lowest/20 backdrop-blur-md text-surface-bright font-label-sm text-label-sm uppercase tracking-widest mb-4 ghost-hairline">
+              Artisanal Bakery &amp; Slow Bar
+            </span>
+<h1 class="font-display-hero text-display-hero-mobile md:text-display-hero text-surface-bright mb-3 drop-shadow-sm font-semibold">
+              Welcome to Our Story
+            </h1>
+<p class="font-headline-sm text-headline-sm text-primary-fixed mb-5 italic tracking-wide font-medium">
+              Where Every Bite Tells a Story.
+            </p>
+<p class="font-body-md text-body-md md:font-body-lg md:text-body-lg text-surface-variant/90 max-w-2xl mx-auto mb-8 font-light leading-relaxed">
+              Temukan kehangatan dalam setiap sajian. Dari aroma kopi yang menenangkan hingga pastry yang dibuat dengan sepenuh hati, setiap kunjungan ke Our Story adalah cerita yang layak dikenang.
+            </p>
+<div class="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
+<a class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-secondary transition-all duration-200 active:scale-95 shadow-md" href="menu.html">
+                Lihat Menu
+              </a>
+<a class="w-full sm:w-auto px-8 py-3.5 rounded-full border border-surface-bright/60 bg-surface-container-lowest/10 backdrop-blur-md text-surface-bright font-label-lg text-label-lg hover:bg-surface-container-lowest hover:text-on-surface transition-all duration-200 active:scale-95" href="contact.html">
+                Kunjungi Kami
+              </a>
+</div>
+<!-- Carousel Indicator Dots -->
+<div class="flex items-center gap-2.5 mt-10">
+<span class="w-8 h-2 rounded-full bg-primary-fixed transition-all"></span>
+<span class="w-2 h-2 rounded-full bg-surface-bright/50 hover:bg-surface-bright cursor-pointer transition-all"></span>
+<span class="w-2 h-2 rounded-full bg-surface-bright/50 hover:bg-surface-bright cursor-pointer transition-all"></span>
+<span class="w-2 h-2 rounded-full bg-surface-bright/50 hover:bg-surface-bright cursor-pointer transition-all"></span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 2: ABOUT US PREVIEW (Asymmetric Bento / 2-Column Split) -->
+<section class="py-16 md:py-24 bg-surface" id="about">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+<!-- Left Column: Story Text (7 Columns Desktop) -->
+<div class="lg:col-span-7 flex flex-col items-start pr-0 lg:pr-6">
+<div class="flex items-center gap-3 mb-3">
+<span class="w-8 h-px bg-primary-container"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-semibold">
+                OUR STORY
+              </span>
+</div>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-2 font-semibold">
+              A Little About Us
+            </h2>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-6 italic">
+              Lebih dari Sekadar Café
+            </h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6 leading-relaxed">
+              Our Story hadir sebagai ruang nyaman untuk menikmati momen sederhana yang berarti. Kami percaya bahwa secangkir kopi, sepotong kue, dan percakapan hangat mampu menciptakan cerita yang tidak terlupakan.
+            </p>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 leading-relaxed">
+              Setiap produk kami dibuat dengan bahan pilihan, perhatian terhadap detail, dan sentuhan kasih untuk menghadirkan rasa terbaik di setiap kunjungan. Dari Bandung hingga Yogyakarta, kami terus merawat kehangatan ini untuk setiap penikmat jeda.
+            </p>
+<a class="inline-flex items-center gap-3 px-7 py-3 rounded-full border border-secondary text-secondary font-label-lg text-label-lg hover:bg-secondary hover:text-on-secondary transition-all duration-200 active:scale-95 group" href="about.html">
+<span>Kenali Kami Lebih Dekat</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<!-- Right Column: Aesthetic Café Photography (5 Columns Desktop) -->
+<div class="lg:col-span-5 relative">
+<div class="relative rounded-2xl overflow-hidden warm-card-shadow bg-surface-container-high p-2">
+<img class="w-full h-[480px] object-cover rounded-xl" data-alt="Interior view of an intimate artisanal Japanese-Scandinavian style café with warm honey oak wood tables, neutral textured plaster walls, sunlit linen curtains, and a quiet ceramic mug resting peacefully on a polished wooden counter in soft morning daylight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwC9Z9jbv9yl7RKTvZcyDIbDlUjGk_hGKSL-2VNhKTooUeviI2mEwZ5etM_SgktsqWcQ0AzGzBxUk5xFkzrFc0ZH9uOjvoJ8M8AtaT6NYV-lg2FqN1toq3RI-LdpCvdEkkAPyxf_jhoKGysR0dICmqbwp0UWLwAY7HXU5B_Quc7VI5g2gmDuDh9qXD6CYDnF9odhgttfpV-GOZmHnGW7ynMi1OLAsGRsqGKBESX36g5ByHYLPG7pj4"/>
+<div class="absolute bottom-6 left-6 right-6 p-4 rounded-xl bg-surface-container-lowest/90 backdrop-blur-md ghost-hairline text-left">
+<p class="font-headline-sm text-headline-sm text-secondary italic mb-0.5">Oven Story Sanctuary</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Freshly baked moments, made for your daily pause.</p>
+</div>
+</div>
+<!-- Decorative Accent Layer -->
+<div class="absolute -top-4 -right-4 w-32 h-32 bg-secondary-container/40 rounded-full blur-2xl -z-10"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 3: FEATURED MENU ("Menu Favorit") -->
+<section class="py-16 md:py-24 bg-surface-container-low border-y border-outline-variant/30" id="menu">
+<div class="max-w-7xl mx-auto px-6 lg:px-12 text-center">
+<!-- Title Cluster -->
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-semibold mb-2 block">
+          CURATED SPECIALTIES
+        </span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface font-semibold mb-2">
+          Menu Favorit
+        </h2>
+<p class="font-headline-sm text-headline-sm text-secondary italic mb-12 max-w-xl mx-auto">
+          Sweet Moments, Specially Made for You.
+        </p>
+<!-- Product Cards Grid (4 Items) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 text-left">
+<!-- Card 1: Strawberry Dream Cake -->
+<div class="bg-surface-container-lowest rounded-2xl p-4 warm-card-shadow ghost-hairline flex flex-col justify-between group hover:-translate-y-1 transition-transform duration-300">
+<div>
+<div class="w-full h-64 rounded-xl overflow-hidden mb-4 relative bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A lush multi-tiered round strawberry dream sponge cake adorned with fresh bright red strawberries on pure white fluffy whipped cream and elegant silky white ribbon bows, presented on a soft marble pedestal with bright editorial lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8uVlWmuNRJoCeygYmbLHmNJw-dcbpbdZliJuMTV0D6ycCdeYzpC1pgH_7MLkDvbXjEvbZHW3vAyzINz761sMpHJmRbB1okWzNhcRPrNpj139jtmZGk2F6WZtvZi-ANXN5j4O_XSe6teCQWpBdW0C4LQIIJh56IGc_XoVYhih31tzx4MuEYbujXFB99UoLE9iXwTmHG2ZvxBRroSGzKm5XHRxno3gDqoTOt5gkSN8HfQHoqZRwZ2FO"/>
+<span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm shadow-sm">
+                  Chef Pick
+                </span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2 font-semibold">
+                Strawberry Dream Cake
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4 line-clamp-2">
+                Fresh strawberries, soft vanilla sponge, whipped cream, elegant ribbon decor.
+              </p>
+</div>
+<div class="pt-3 border-t border-outline-variant/30 flex items-center justify-between mt-2">
+<span class="font-headline-sm text-headline-sm text-primary font-semibold">
+                Rp 45.000
+              </span>
+<button aria-label="Add Strawberry Dream Cake to Order" class="p-2 rounded-full bg-surface-container hover:bg-primary hover:text-on-primary transition-colors text-on-surface">
+<span class="material-symbols-outlined text-[20px]" data-icon="add">add</span>
+</button>
+</div>
+</div>
+<!-- Card 2: Miffy's Berry Tart -->
+<div class="bg-surface-container-lowest rounded-2xl p-4 warm-card-shadow ghost-hairline flex flex-col justify-between group hover:-translate-y-1 transition-transform duration-300">
+<div>
+<div class="w-full h-64 rounded-xl overflow-hidden mb-4 relative bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A charming boutique artisanal berry tart in a golden crust topped with plump fresh raspberries and an adorable handcrafted bunny shaped marzipan figure with tiny daisy sugar flowers, warm cozy ambient table setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8yZmMtKCFP162ABuqCtuAhNRKbaoaMN_3dXGwd6Ny1G8JldOaC4yy9qxQswS94BkQSL_kCvdVA3gtwusYxqBTkyNjLMDLdh0VUjcaiKKTj2sAMaqzcmIxXA72j_97_5dL8QqFn43fv6Ma31T0g6xqGO5K6ea3EYwGPYhl1WUbpQ8hLGTKJjnEdXK-S6509sDwKRPMI5Z9PBziDfHTnPJB_bzSR_0wGSWhHbMrtrx7a63WhCCzkEdK"/>
+<span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm shadow-sm">
+                  Signature
+                </span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2 font-semibold">
+                Miffy's Berry Tart
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4 line-clamp-2">
+                Buttery tart crust, fresh raspberry toppings, adorable bunny decoration, creamy filling.
+              </p>
+</div>
+<div class="pt-3 border-t border-outline-variant/30 flex items-center justify-between mt-2">
+<span class="font-headline-sm text-headline-sm text-primary font-semibold">
+                Rp 38.000
+              </span>
+<button aria-label="Add Miffy Berry Tart to Order" class="p-2 rounded-full bg-surface-container hover:bg-primary hover:text-on-primary transition-colors text-on-surface">
+<span class="material-symbols-outlined text-[20px]" data-icon="add">add</span>
+</button>
+</div>
+</div>
+<!-- Card 3: Morning Brew -->
+<div class="bg-surface-container-lowest rounded-2xl p-4 warm-card-shadow ghost-hairline flex flex-col justify-between group hover:-translate-y-1 transition-transform duration-300">
+<div>
+<div class="w-full h-64 rounded-xl overflow-hidden mb-4 relative bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A ceramic handcrafted pottery cup filled with freshly poured signature espresso coffee with smooth velvety microfoam latte art, sitting next to roasted coffee beans on a warm rustic wooden tray with soft morning window light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuATCDOElPU1oRaWruJoWr1fYNEODDDrJFJRKltskSlrcAvn3pj9Nej8q1o-bDxyX52TcE-cHPR2UtqIn1PoiiAKm9awGDykpU5CddIfTzSg3-JkS8U3uJwm5hKYPfQL0BODxN11pPAX2bU4Zyi52W4obtogbWuoN_zZeF31a-ViR0gv6XHmw7xSap6gNve6djX6Kpk8ryz5MtvOYEdBv9W4FQpmh8qVFnQvKuMPvwGB1tGcJpe4fYsx"/>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2 font-semibold">
+                Morning Brew
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4 line-clamp-2">
+                Freshly brewed signature coffee, rich aroma, smooth and comforting flavor.
+              </p>
+</div>
+<div class="pt-3 border-t border-outline-variant/30 flex items-center justify-between mt-2">
+<span class="font-headline-sm text-headline-sm text-primary font-semibold">
+                Rp 28.000
+              </span>
+<button aria-label="Add Morning Brew to Order" class="p-2 rounded-full bg-surface-container hover:bg-primary hover:text-on-primary transition-colors text-on-surface">
+<span class="material-symbols-outlined text-[20px]" data-icon="add">add</span>
+</button>
+</div>
+</div>
+<!-- Card 4: Cinnamon Bonbon -->
+<div class="bg-surface-container-lowest rounded-2xl p-4 warm-card-shadow ghost-hairline flex flex-col justify-between group hover:-translate-y-1 transition-transform duration-300">
+<div>
+<div class="w-full h-64 rounded-xl overflow-hidden mb-4 relative bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Golden brown freshly baked cinnamon bonbon brioche pastries drizzled with warm amber honey glaze, dusted with delicate powdered sugar, on a handcrafted ceramic baking plate with buttery rustic texture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuDblJ0n7B_mrN2rIcJFmY4EX2wqNbsujw-gBlMUyv7gC4_14a_bV2clXNIN78NF6Zppele8U1RWKNs9DbUvrV-has4Oy4V1PnGwAjTwAujTjahwAgHXIwsq6FX3yZ9irFI0SaTPA2Y0WvpToUpxLBmbdZNuB4yIJCoNX9djZwO0zxqpJeX81DlaynoOHulvrCOkbb9Diosmxo4Ggmst00BxbQF88DXwij_ZIyHe4OuIFkKn1o8L47"/>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2 font-semibold">
+                Cinnamon Bonbon
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4 line-clamp-2">
+                Soft baked pastry, sweet cinnamon aroma, warm buttery flavor.
+              </p>
+</div>
+<div class="pt-3 border-t border-outline-variant/30 flex items-center justify-between mt-2">
+<span class="font-headline-sm text-headline-sm text-primary font-semibold">
+                Rp 24.000
+              </span>
+<button aria-label="Add Cinnamon Bonbon to Order" class="p-2 rounded-full bg-surface-container hover:bg-primary hover:text-on-primary transition-colors text-on-surface">
+<span class="material-symbols-outlined text-[20px]" data-icon="add">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Center CTA Button -->
+<div class="mt-14">
+<a class="inline-flex items-center justify-center px-9 py-3.5 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-all duration-200 active:scale-95 shadow-md" href="menu.html">
+            Explore Our Menu
+          </a>
+</div>
+</div>
+</section>
+<!-- SECTION 4: WHY CHOOSE OUR STORY -->
+<section class="py-16 md:py-24 bg-surface">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="text-center max-w-2xl mx-auto mb-14">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-semibold mb-2 block">
+            OUR PROMISE
+          </span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface font-semibold mb-3">
+            Why You'll Love Our Story
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Setiap detail kami rangkai dengan teliti demi memberikan momen relaksasi terbaik untuk Anda.
+          </p>
+</div>
+<!-- 4 Feature Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="p-8 rounded-2xl bg-surface-container-low ghost-hairline hover:bg-surface-container transition-colors">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed/50 text-secondary flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-[26px]" data-icon="bakery_dining">bakery_dining</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2 font-semibold">
+              Freshly Baked Daily
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Setiap pastry dibuat dengan segar untuk menjaga kualitas, tekstur, dan cita rasa terbaik.
+            </p>
+</div>
+<div class="p-8 rounded-2xl bg-surface-container-low ghost-hairline hover:bg-surface-container transition-colors">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed/50 text-secondary flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-[26px]" data-icon="spa">spa</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2 font-semibold">
+              Premium Ingredients
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Kami menggunakan bahan-bahan pilihan untuk menghasilkan sajian berkualitas tinggi.
+            </p>
+</div>
+<div class="p-8 rounded-2xl bg-surface-container-low ghost-hairline hover:bg-surface-container transition-colors">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed/50 text-secondary flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-[26px]" data-icon="chair">chair</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2 font-semibold">
+              Cozy Atmosphere
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Tempat yang hangat dan nyaman untuk bersantai, belajar, bekerja, maupun berbagi cerita.
+            </p>
+</div>
+<div class="p-8 rounded-2xl bg-surface-container-low ghost-hairline hover:bg-surface-container transition-colors">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed/50 text-secondary flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-[26px]" data-icon="favorite">favorite</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2 font-semibold">
+              Made With Love
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Setiap hidangan dipersiapkan dengan perhatian dan ketulusan hati para artisan baker.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 5: VISIT OUR CAFÉ ("Kunjungi Kami") -->
+<section class="py-16 md:py-24 bg-surface-container-low" id="contact">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center bg-surface-container-lowest rounded-3xl p-8 lg:p-14 warm-card-shadow ghost-hairline">
+<!-- Left Column: Details & Locations -->
+<div class="lg:col-span-6 flex flex-col justify-center">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-semibold mb-2 block">
+              FIND YOUR PAUSE
+            </span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface font-semibold mb-6">
+              Kunjungi Kami
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 leading-relaxed">
+              Nikmati hangatnya wangi mentega dan kebersamaan di café kami. Pintu kami senantiasa terbuka untuk menyambut setiap kunjungan dan obrolan berharga Anda.
+            </p>
+<!-- Location Markers -->
+<div class="space-y-4 mb-8">
+<div class="flex items-start gap-3.5">
+<span class="material-symbols-outlined text-primary text-[24px] mt-0.5" data-icon="location_on" data-weight="fill" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-medium">Yogyakarta Studio</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Jalan Sabirin, no 40, Kotabaru, Yogyakarta</p>
+</div>
+</div>
+<div class="flex items-start gap-3.5">
+<span class="material-symbols-outlined text-primary text-[24px] mt-0.5" data-icon="location_on" data-weight="fill" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-medium">Bandung Heritage</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Jalan Braga, no 56, Bandung</p>
+</div>
+</div>
+</div>
+<!-- Operating Hours & Contact Details -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-6 border-t border-outline-variant/30 mb-8">
+<div>
+<span class="font-label-sm text-label-sm text-primary font-semibold uppercase tracking-wider block mb-1">Jam Operasional</span>
+<p class="font-body-sm text-body-sm text-on-surface">Senin - Jumat: 08:00 - 21:00</p>
+<p class="font-body-sm text-body-sm text-on-surface">Sabtu - Minggu: 07:30 - 22:00</p>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-primary font-semibold uppercase tracking-wider block mb-1">Kontak Kami</span>
+<p class="font-body-sm text-body-sm text-on-surface">+62 823-6638-763</p>
+<p class="font-body-sm text-body-sm text-on-surface">hello@ourstory.id</p>
+</div>
+</div>
+<div>
+<a class="inline-flex items-center gap-2 px-8 py-3 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-all duration-200 active:scale-95 shadow-sm" href="https://maps.google.com" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]" data-icon="directions">directions</span>
+<span>Get Directions</span>
+</a>
+</div>
+</div>
+<!-- Right Column: Stylized Minimalist Map Preview -->
+<div class="lg:col-span-6 relative w-full h-[400px] lg:h-[480px] rounded-2xl overflow-hidden ghost-hairline bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A stylized warm beige and taupe architectural vector street map layout with minimal geometric roads, featuring an elegant dark espresso coffee pin marker placed over the Kotabaru neighborhood in a quiet artistic visual style." data-location="Yogyakarta" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCK6ZNFqogv3kolNrcJC7ZlpXwXR56pgaeM3pDiFNonGAmUlB3NK4a2FsA5BO0FaGDbMO9g_Ab5PRqhqYvWvAyjYF7V4kDyeNGsAqR1k26zS0_pS7x_X1WqLpCzuf-bDNQWIKXYCOPoi2d5AUE6gvSuNb_2XD1RlpUWI6D-uc7ZKJdrHUVCGBsmxv967GdrIOj8OCu3FFVtHeq1DTixrqtRxtaSaIx5DyZ9mI1C8b3Hu6h5aJg9UGOo"/>
+<!-- Overlay Pin Pill for Visual Charm -->
+<div class="absolute top-6 left-6 px-4 py-2.5 rounded-full bg-surface-container-lowest/95 backdrop-blur-md shadow-md flex items-center gap-2 ghost-hairline">
+<span class="w-3 h-3 rounded-full bg-primary-container animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-on-surface font-medium">Kotabaru &amp; Braga Branch Active</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- FOOTER (Source of Truth: Shared Components JSON) -->
+<footer class="bg-secondary dark:bg-on-background text-on-secondary dark:text-inverse-on-surface w-full border-t border-secondary-fixed-dim/20 dark:border-outline/20">
+<div class="max-w-7xl mx-auto px-6 lg:px-12 py-16 lg:py-20">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12 mb-14">
+<!-- Col 1: Brand Wordmark & Story -->
+<div class="space-y-4">
+<span class="font-headline-md text-headline-md tracking-normal text-secondary-fixed dark:text-secondary-fixed-dim block uppercase font-bold">
+            OUR STORY
+          </span>
+<p class="font-body-sm text-body-sm text-on-secondary/80 dark:text-surface-variant leading-relaxed">
+            Freshly baked moments, made for your pause. Menghadirkan roti artisanal, kue lembut, dan kopi pilihan dengan kehangatan rasa dari Yogyakarta &amp; Bandung.
+          </p>
+<div class="flex items-center gap-4 pt-2">
+<a aria-label="Instagram" class="w-9 h-9 rounded-full bg-secondary-container/20 flex items-center justify-center text-secondary-fixed hover:bg-secondary-fixed hover:text-on-secondary-fixed transition-colors" href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+<span class="material-symbols-outlined text-[18px]" data-icon="photo_camera">photo_camera</span>
+</a>
+<a aria-label="Mail" class="w-9 h-9 rounded-full bg-secondary-container/20 flex items-center justify-center text-secondary-fixed hover:bg-secondary-fixed hover:text-on-secondary-fixed transition-colors" href="mailto:oven.story@gmail.com">
+<span class="material-symbols-outlined text-[18px]" data-icon="mail">mail</span>
+</a>
+<a aria-label="Location" class="w-9 h-9 rounded-full bg-secondary-container/20 flex items-center justify-center text-secondary-fixed hover:bg-secondary-fixed hover:text-on-secondary-fixed transition-colors" href="contact.html#map-canvas">
+<span class="material-symbols-outlined text-[18px]" data-icon="location_on">location_on</span>
+</a>
+</div>
+</div>
+<!-- Col 2: Quick Links (From JSON links) -->
+<div>
+<h4 class="font-headline-sm text-headline-sm text-secondary-fixed dark:text-secondary-fixed-dim mb-4">
+            Navigasi
+          </h4>
+<ul class="space-y-2.5 font-label-md text-label-md">
+<li>
+<a class="text-secondary-fixed dark:text-secondary-fixed font-semibold underline underline-offset-4" href="index.html">Home</a>
+</li>
+<li>
+<a class="text-on-secondary/80 dark:text-surface-variant hover:text-secondary-fixed transition-colors" href="about.html">About Us</a>
+</li>
+<li>
+<a class="text-on-secondary/80 dark:text-surface-variant hover:text-secondary-fixed transition-colors" href="our-story.html">Our Story</a>
+</li>
+<li>
+<a class="text-on-secondary/80 dark:text-surface-variant hover:text-secondary-fixed transition-colors" href="menu.html">Menu</a>
+</li>
+<li>
+<a class="text-on-secondary/80 dark:text-surface-variant hover:text-secondary-fixed transition-colors" href="contact.html">Contact</a>
+</li>
+</ul>
+</div>
+<!-- Col 3: Opening Hours -->
+<div>
+<h4 class="font-headline-sm text-headline-sm text-secondary-fixed dark:text-secondary-fixed-dim mb-4">
+            Jam Buka
+          </h4>
+<div class="space-y-3 font-body-sm text-body-sm text-on-secondary/80 dark:text-surface-variant">
+<div>
+<p class="font-medium text-on-secondary">Weekday (Senin - Jumat)</p>
+<p>08:00 WIB - 21:00 WIB</p>
+</div>
+<div>
+<p class="font-medium text-on-secondary">Weekend (Sabtu - Minggu)</p>
+<p>07:30 WIB - 22:00 WIB</p>
+</div>
+<p class="text-[12px] italic text-secondary-fixed/80 pt-1">Fresh batch dipanggang setiap jam 08:00 &amp; 14:00.</p>
+</div>
+</div>
+<!-- Col 4: Legal & Policies -->
+<div>
+<h4 class="font-headline-sm text-headline-sm text-secondary-fixed dark:text-secondary-fixed-dim mb-4">
+            Informasi
+          </h4>
+<ul class="space-y-2.5 font-label-md text-label-md">
+<li>
+<a class="text-on-secondary/80 dark:text-surface-variant hover:text-secondary-fixed transition-colors" href="#">Privacy Policy</a>
+</li>
+<li>
+<a class="text-on-secondary/80 dark:text-surface-variant hover:text-secondary-fixed transition-colors" href="#">Terms of Service</a>
+</li>
+<li>
+<p class="font-body-sm text-body-sm text-on-secondary/70 mt-4">
+                Pemesanan dalam jumlah besar &amp; hampers silakan hubungi WhatsApp kami.
+              </p>
+</li>
+</ul>
+</div>
+</div>
+<!-- Copyright Bar -->
+<div class="pt-8 border-t border-secondary-fixed-dim/20 dark:border-outline/20 text-center flex flex-col sm:flex-row items-center justify-between gap-4 font-body-sm text-body-sm text-on-secondary/70 dark:text-surface-variant">
+<p>Copyright 2026 Our Story Café &amp; Bakery. All Rights Reserved.</p>
+<p class="italic">Freshly Baked Moments, Made for Your Pause.</p>
+</div>
+</div>
+</footer>
+</body></html>
